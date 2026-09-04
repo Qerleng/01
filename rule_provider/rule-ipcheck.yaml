@@ -56,8 +56,8 @@ payload:
   - DOMAIN-SUFFIX,ifconfig.co
   - DOMAIN-SUFFIX,ip.gs
   - DOMAIN-SUFFIX,iplocation.net
-  - DOMAIN-SUFFIX,ipip.net
   - DOMAIN-SUFFIX,test-ipv6.cl
+  - DOMAIN-SUFFIX,test-ipv6.cz
   - DOMAIN-SUFFIX,showmyip.com
   - DOMAIN-SUFFIX,whatismyip.uno
   - DOMAIN-SUFFIX,router-network.com
@@ -97,32 +97,32 @@ payload:
   - DOMAIN-SUFFIX,ip2location.io
   - DOMAIN-SUFFIX,ipwho.is
   - DOMAIN-SUFFIX,freeipapi.com
+  - DOMAIN-SUFFIX,ipip.net
   - DOMAIN-SUFFIX,test-ipv6.com
   - DOMAIN-SUFFIX,testipv6.de
   - DOMAIN-SUFFIX,sixte.st
   - DOMAIN-SUFFIX,test-ipv6.se
   - DOMAIN-SUFFIX,test-ipv6.is
   - DOMAIN-SUFFIX,test-ipv6.hu
-  - DOMAIN-SUFFIX,test-ipv6.cz
-  - DOMAIN-SUFFIX,pconline.com.cn
+  - DOMAIN-SUFFIX,test-ipv6.roedu.net
+  - DOMAIN-SUFFIX,test-ipv6.epic.network
+  - DOMAIN-SUFFIX,test-ipv6.freerangecloud.com
   - DOMAIN-SUFFIX,test-ipv6.arauc.br
-  - DOMAIN-SUFFIX,test-ipv6.go6.si
   - DOMAIN-SUFFIX,test-ipv6.carnet.hr
   - DOMAIN-SUFFIX,test-ipv6.fratec.net
-  - DOMAIN-SUFFIX,test-ipv6.freerangecloud.com
-  - DOMAIN-SUFFIX,test-ipv6.alpinedc.ch
-  - DOMAIN-SUFFIX,test-ipv6.epic.network
-  - DOMAIN-SUFFIX,test-ipv6.ttk.ru
-  - DOMAIN-SUFFIX,test-ipv6.belwue.net
   - DOMAIN-SUFFIX,test-ipv6.iu13.net
+  - DOMAIN-SUFFIX,pconline.com.cn
+  - DOMAIN-SUFFIX,test-ipv6.belwue.net
+  - DOMAIN-SUFFIX,test-ipv6.go6.si
+  - DOMAIN-SUFFIX,test-ipv6.ttk.ru
+  - DOMAIN-SUFFIX,test-ipv6.alpinedc.ch
   - DOMAIN-SUFFIX,test-ipv6.noroutetohost.net
-  - DOMAIN-SUFFIX,test-ipv6.roedu.net
+  - DOMAIN-SUFFIX,ds.metric.gstatic.com
   - DOMAIN-SUFFIX,v4.metric.gstatic.com
   - DOMAIN-SUFFIX,test-ipv6.ke.liquidtelecom.net
   - DOMAIN-SUFFIX,test-ipv6.sin.vr.org
   - DOMAIN-SUFFIX,test-ipv6.cs.umd.edu
   - DOMAIN-SUFFIX,test-ipv6.csclub.uwaterloo.ca
-  - DOMAIN-SUFFIX,ds.metric.gstatic.com
   - DOMAIN-KEYWORD,browserleaks
   - DOMAIN-KEYWORD,db-ip
   - DOMAIN-KEYWORD,dns-leak
@@ -148,5 +148,5 @@ payload:
   - DOMAIN-KEYWORD,myip
   - DOMAIN-KEYWORD,whatismyip
   - DOMAIN-KEYWORD,whatismyisp
-  - DOMAIN-SUFFIX,testipv6.cn
   - DOMAIN-SUFFIX,myip.la
+  - DOMAIN-SUFFIX,testipv6.cn

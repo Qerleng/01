@@ -1,29 +1,30 @@
 payload:
   - DOMAIN,www.speedtest.net.cdn.cloudflare.net
   - DOMAIN-SUFFIX,real-debrid.com
-  - DOMAIN-SUFFIX,speedtest.net
-  - DOMAIN-SUFFIX,openspeedtest.com
+  - DOMAIN-SUFFIX,pingtest.net
+  - DOMAIN-SUFFIX,webtest.net
   - DOMAIN-SUFFIX,cachefly.net
-  - DOMAIN-SUFFIX,uwn.com
+  - DOMAIN-SUFFIX,cdnst.net
   - DOMAIN-SUFFIX,loadingtest.com
   - DOMAIN-SUFFIX,testmy.net
-  - DOMAIN-SUFFIX,speedtestcustom.com
+  - DOMAIN-SUFFIX,cellmaps.com
   - DOMAIN-SUFFIX,wifiman.com
   - DOMAIN-SUFFIX,wifiman.me
-  - DOMAIN-SUFFIX,webtest.net
+  - DOMAIN-SUFFIX,uwn.com
   - DOMAIN-SUFFIX,bandwidthplace.com
-  - DOMAIN-SUFFIX,cellmaps.com
-  - DOMAIN-SUFFIX,cdnst.net
-  - DOMAIN-SUFFIX,speedtest.co
+  - DOMAIN-SUFFIX,openspeedtest.com
+  - DOMAIN-SUFFIX,speedtestcustom.com
+  - DOMAIN-SUFFIX,speedtest.net
   - DOMAIN-SUFFIX,ekahau.cloud
   - DOMAIN-SUFFIX,ekahau.com
   - DOMAIN-SUFFIX,ookla.com
   - DOMAIN-SUFFIX,ooklaserver.net
-  - DOMAIN-SUFFIX,pingtest.net
-  - DOMAIN-SUFFIX,speed.cloudflare.com
+  - DOMAIN-SUFFIX,speedtest.co
   - DOMAIN-SUFFIX,speed.dler.io
   - DOMAIN-SUFFIX,proof.ovh.net
   - DOMAIN-SUFFIX,broadbandspeedchecker.co.uk
+  - DOMAIN-SUFFIX,speed.cloudflare.com
+  - DOMAIN-SUFFIX,ookla-speedtest-central.hgconair.hgc.com.hk
   - DOMAIN-KEYWORD,speedtest
   - DOMAIN-KEYWORD,speedtestcustom
   - DOMAIN-KEYWORD,openspeedtest
