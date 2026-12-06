@@ -18,7 +18,6 @@ payload:
   - DOMAIN-SUFFIX,wd.adcolony.com
   - DOMAIN-SUFFIX,static.media.net
   - DOMAIN-SUFFIX,media.net
-  - DOMAIN-SUFFIX,adservetx.media.net
   - DOMAIN-SUFFIX,analytics.google.com
   - DOMAIN-SUFFIX,click.googleanalytics.com
   - DOMAIN-SUFFIX,google-analytics.com
@@ -29,7 +28,6 @@ payload:
   - DOMAIN-SUFFIX,script.hotjar.com
   - DOMAIN-SUFFIX,surveys.hotjar.com
   - DOMAIN-SUFFIX,careers.hotjar.com
-  - DOMAIN-SUFFIX,events.hotjar.io
   - DOMAIN-SUFFIX,mouseflow.com
   - DOMAIN-SUFFIX,cdn.mouseflow.com
   - DOMAIN-SUFFIX,o2.mouseflow.com
@@ -63,7 +61,6 @@ payload:
   - DOMAIN-SUFFIX,analytics.pointdrive.linkedin.com
   - DOMAIN-SUFFIX,ads.pinterest.com
   - DOMAIN-SUFFIX,log.pinterest.com
-  - DOMAIN-SUFFIX,analytics.pinterest.com
   - DOMAIN-SUFFIX,trk.pinterest.com
   - DOMAIN-SUFFIX,events.reddit.com
   - DOMAIN-SUFFIX,events.redditmedia.com
@@ -78,7 +75,6 @@ payload:
   - DOMAIN-SUFFIX,ads.yahoo.com
   - DOMAIN-SUFFIX,analytics.yahoo.com
   - DOMAIN-SUFFIX,geo.yahoo.com
-  - DOMAIN-SUFFIX,udc.yahoo.com
   - DOMAIN-SUFFIX,udcm.yahoo.com
   - DOMAIN-SUFFIX,analytics.query.yahoo.com
   - DOMAIN-SUFFIX,partnerads.ysm.yahoo.com
@@ -130,7 +126,8 @@ payload:
   - DOMAIN-SUFFIX,books-analytics-events.apple.com
   - DOMAIN-SUFFIX,weather-analytics-events.apple.com
   - DOMAIN-SUFFIX,notes-analytics-events.apple.com
-*$3p,domain=d3ward.github.io
-/pagead.js$domain=d3ward.github.io
-@@*$redirect-rule,domain=d3ward.github.io
-d3ward.github.io##.textads
+*$3p,domain=adblock.turtlecute.org
+/pagead.js$domain=adblock.turtlecute.org
+/widget/ads.$domain=adblock.turtlecute.org
+@@*$redirect-rule,domain=adblock.turtlecute.org
+adblock.turtlecute.org##.textads
