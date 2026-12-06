@@ -5,7 +5,6 @@ payload:
   - DOMAIN-SUFFIX,adeumssp.com
   - DOMAIN-SUFFIX,admarketplace.net
   - DOMAIN-SUFFIX,adreach.co
-  - DOMAIN-SUFFIX,ads.d21.media
   - DOMAIN-SUFFIX,ads.indosatooredoo.com
   - DOMAIN-SUFFIX,ads.telkomsel.com
   - DOMAIN-SUFFIX,adsbingo.com
@@ -13,9 +12,7 @@ payload:
   - DOMAIN-SUFFIX,adskom.com
   - DOMAIN-SUFFIX,adslop.com
   - DOMAIN-SUFFIX,adstarsmedia.co.id
-  - DOMAIN-SUFFIX,alertpay.com
   - DOMAIN-SUFFIX,ampclicks.com
-  - DOMAIN-SUFFIX,bellaads.com
   - DOMAIN-SUFFIX,berangkasilmu.com
   - DOMAIN-SUFFIX,cdnasiaclub.com
   - DOMAIN-SUFFIX,cfs.uzone.id
@@ -27,6 +24,7 @@ payload:
   - DOMAIN-SUFFIX,forumiklan.com
   - DOMAIN-SUFFIX,groupiklan.com
   - DOMAIN-SUFFIX,gudangbanner.com
+  - DOMAIN-SUFFIX,gummy-debt.com
   - DOMAIN-SUFFIX,halal.ad
   - DOMAIN-SUFFIX,hitadsmedia.com
   - DOMAIN-SUFFIX,ibnads.xl.co.id
@@ -64,7 +62,6 @@ payload:
   - DOMAIN-SUFFIX,sarapbeh.com
   - DOMAIN-SUFFIX,see-work.info
   - DOMAIN-SUFFIX,serbada.com
-  - DOMAIN-SUFFIX,shiokambing2.com
   - DOMAIN-SUFFIX,sitti.co.id
   - DOMAIN-SUFFIX,tadex.id
   - DOMAIN-SUFFIX,teliad.com
@@ -80,76 +77,56 @@ payload:
   - DOMAIN-SUFFIX,webiklan.com
   - DOMAIN-SUFFIX,yesads.com
   - DOMAIN-SUFFIX,9eb10b7a3d04a.com
-  - DOMAIN-SUFFIX,a.magsrv.com
-  - DOMAIN-SUFFIX,adplus.co.id
+  - DOMAIN-SUFFIX,ads.mssb.cloud
   - DOMAIN-SUFFIX,afbcashidr.com
-  - DOMAIN-SUFFIX,auredzeon.com
+  - DOMAIN-SUFFIX,aurum.tirto.id
   - DOMAIN-SUFFIX,bondeddarkenedswerve.com
   - DOMAIN-SUFFIX,brand.ad
   - DOMAIN-SUFFIX,dairouzy.net
+  - DOMAIN-SUFFIX,decafeligiblyhad.com
   - DOMAIN-SUFFIX,doathair.com
   - DOMAIN-SUFFIX,edomz.com
   - DOMAIN-SUFFIX,filebanner.com
-  - DOMAIN-SUFFIX,fj.fatsoeslandmil.com
-  - DOMAIN-SUFFIX,flexterkita.com
-  - DOMAIN-SUFFIX,fnasmpygwa.com
+  - DOMAIN-SUFFIX,gajukogyxywahu.com
   - DOMAIN-SUFFIX,gaslah.my.id
   - DOMAIN-SUFFIX,iwtserve.com
   - DOMAIN-SUFFIX,jagoiklan.com
-  - DOMAIN-SUFFIX,lokeriklan.com
+  - DOMAIN-SUFFIX,motionless-bus.com
   - DOMAIN-SUFFIX,mousheen.net
-  - DOMAIN-SUFFIX,octafx.com
-  - DOMAIN-SUFFIX,poweredby.jads.co
+  - DOMAIN-SUFFIX,newrevive.detik.com
+  - DOMAIN-SUFFIX,prizefamily.com
+  - DOMAIN-SUFFIX,push.cnnindonesia.com
   - DOMAIN-SUFFIX,realwap.net
-  - DOMAIN-SUFFIX,sebar.idblognetwork.com
+  - DOMAIN-SUFFIX,rfesgftfefdesrfewsterwtfgewtfe.store
+  - DOMAIN-SUFFIX,theme-sphere.com
   - DOMAIN-SUFFIX,villainoussession.com
   - DOMAIN-SUFFIX,vkwaeo.com
   - DOMAIN-SUFFIX,yllix.com
-  - DOMAIN-SUFFIX,388hero.bio
-  - DOMAIN-SUFFIX,akseskaiko.cam
   - DOMAIN-SUFFIX,archivehub.com.ng
-  - DOMAIN-SUFFIX,bandarxl.bio
+  - DOMAIN-SUFFIX,atgroup-link.id
   - DOMAIN-SUFFIX,bergurukecina.fun
-  - DOMAIN-SUFFIX,bisnis4d.bio
   - DOMAIN-SUFFIX,c-stat.eu
   - DOMAIN-SUFFIX,cdnfgo.xyz
   - DOMAIN-SUFFIX,code.global.giraff.io
   - DOMAIN-SUFFIX,embed.dugout.com
-  - DOMAIN-SUFFIX,enakslot.bio
-  - DOMAIN-SUFFIX,gaza-88.com
   - DOMAIN-SUFFIX,goid.space
   - DOMAIN-SUFFIX,goratu.site
+  - DOMAIN-SUFFIX,huntfishbrag.store
   - DOMAIN-SUFFIX,injd.site
   - DOMAIN-SUFFIX,inshorturl.com
-  - DOMAIN-SUFFIX,kegz.site
-  - DOMAIN-SUFFIX,klik.zeus.fun
   - DOMAIN-SUFFIX,klik4.me
-  - DOMAIN-SUFFIX,menujupenta.site
+  - DOMAIN-SUFFIX,layarotaku.id
   - DOMAIN-SUFFIX,moneyfree.co
   - DOMAIN-SUFFIX,nf.diamberproetid.com
-  - DOMAIN-SUFFIX,orangarab.fun
-  - DOMAIN-SUFFIX,ransplay-io.com
-  - DOMAIN-SUFFIX,ratu89.news
-  - DOMAIN-SUFFIX,redirect388herosafest.com
-  - DOMAIN-SUFFIX,redirectbandarxlsafest.com
-  - DOMAIN-SUFFIX,redirectbisnis4dsafest.com
-  - DOMAIN-SUFFIX,refpa3665.com
   - DOMAIN-SUFFIX,rts.gdn
   - DOMAIN-SUFFIX,safelinkearn.com
-  - DOMAIN-SUFFIX,sbobet.host
   - DOMAIN-SUFFIX,scripts.jixie.media
-  - DOMAIN-SUFFIX,shortbioo.com
   - DOMAIN-SUFFIX,statics1.tceru134gsur.ru
   - DOMAIN-SUFFIX,sv.sleeklyyallaer.com
-  - DOMAIN-SUFFIX,tambakbet.vip
-  - DOMAIN-SUFFIX,tantegacor88.link
   - DOMAIN-SUFFIX,terbit21.gdn
   - DOMAIN-SUFFIX,track.aptitudemedia.co
   - DOMAIN-SUFFIX,track.zerofriend.com
   - DOMAIN-SUFFIX,tracker.lazada.co.id
   - DOMAIN-SUFFIX,trackingclick.net
-  - DOMAIN-SUFFIX,traffic-monetizer.com
   - DOMAIN-SUFFIX,trafficfactory.biz
-  - DOMAIN-SUFFIX,ufo777link.com
   - DOMAIN-SUFFIX,vm.ydstinkle.com
-  - DOMAIN-SUFFIX,wg87vip.bet
